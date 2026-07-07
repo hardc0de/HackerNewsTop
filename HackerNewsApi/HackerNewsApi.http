@@ -1,0 +1,6 @@
+@HackerNewsApi_HostAddress = http://localhost:5294
+
+GET {{HackerNewsApi_HostAddress}}/hackernewsapi/
+Accept: application/json
+
+###
